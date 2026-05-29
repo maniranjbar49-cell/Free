@@ -1,0 +1,2 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpfWTlXczRuUll3Mnk4Q3RHTERNWi1IbUV0alNXLXU0NkB2aXAyLm15c3BhY2V4LnNob3A6MjA5MDA=#Shadow%20config%F0%9F%8D%93
+vless://478cc26d-16b3-4fdd-be64-60d5a58c1622@162.159.36.5:80?encryption=none&type=ws&host=tt.andishehparenting.com&path=/&security=none#Shadow%2520config%25F0%259F%2592%258E
